@@ -20,6 +20,12 @@ FROM node:22-bookworm-slim
 ENV NODE_ENV=production
 WORKDIR /usr/src/app
 
+# Apply Debian security fixes, and drop npm/npx (not needed at runtime)
+RUN apt-get update \
+&& apt-get upgrade -y --no-install-recommends \
+&& rm -rf /var/lib/apt/lists/* \
+&& rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
+
 COPY --from=build /build .
 
 # Use node user instead of root for security
