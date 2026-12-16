@@ -1,4 +1,50 @@
 - commits:
+    - subject: Update branding
+      hash: 75b58873765de8f7e15703f42924ed79c38e4c39
+      body: |
+        Refresh the logo, favicon, page markup and styles to the current
+        balena branding.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Alan Boris (@alanb128)
+        signed-off-by: Alan Boris (@alanb128)
+      author: Alan Boris
+      nested: []
+    - subject: Update npm dependencies
+      hash: 4404ca0e5d26aefa358039df3876fcc1158192d6
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Alan Boris (@alanb128)
+        signed-off-by: Alan Boris (@alanb128)
+      author: Alan Boris
+      nested: []
+    - subject: "Dockerfile: Bump Node.js from 22 to 24"
+      hash: 45a073a661b6fc06a300fe4d8c6f1ae57aa44280
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Alan Boris (@alanb128)
+        signed-off-by: Alan Boris (@alanb128)
+      author: Alan Boris
+      nested: []
+    - subject: "Dockerfile: Apply Debian security fixes and drop npm at runtime"
+      hash: 9ea096166f6273709e7bfb3c36ed8ecca4e72a69
+      body: |
+        Apply Debian security fixes in the runtime image and remove npm/npx,
+        which are not needed at runtime, to reduce attack surface and size.
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: Alan Boris
+      nested: []
+  version: 2.0.5
+  title: ""
+  date: 2026-12-16T07:36:21.704Z
+- commits:
     - subject: Fix Dockerfile runtime CMD
       hash: 8e545be5aac291489f527e8f36e3bedc6bc43fac
       body: ""
