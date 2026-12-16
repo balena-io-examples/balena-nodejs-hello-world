@@ -19,7 +19,8 @@
     // objects
 
     var particleColors = {
-        colorOptions: ["DodgerBlue", "OliveDrab", "Gold", "pink", "SlateBlue", "lightblue", "Violet", "PaleGreen", "SteelBlue", "SandyBrown", "Chocolate", "Crimson"],
+        // balena brand palette: orange, plum black, linework grey, mushroom
+        colorOptions: ["#ff6e30", "#27212a", "#918a8c", "#e9dcd3"],
         colorIndex: 0,
         colorIncrementer: 0,
         colorThreshold: 10,
